@@ -16,7 +16,7 @@ class _SplashScreenState extends State<SplashScreen> {
 @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 2), () {
+    Future.delayed(const Duration(seconds: 3), () {
       Get.off(() => const OnboardingScreen01());
     });
   }
@@ -40,6 +40,8 @@ Image.asset("assets/images/splash_image.png",width: 80,),
           ),
           SizedBox(height: 10,),
           CustomText(title: AppStrings.iMustWrite),
+          SizedBox(height: 60,),
+          CircularProgressIndicator(),
         ],
       ),
     );

@@ -6,6 +6,7 @@ import 'package:sm_tech_task/core/constants/app_string.dart';
 import 'package:sm_tech_task/presentation/screens/signin_signup_screen/controller/signIn_signup_screen_controller.dart';
 import 'package:sm_tech_task/presentation/widgets/custom_button.dart';
 import 'package:sm_tech_task/presentation/widgets/custom_text.dart';
+import 'package:sm_tech_task/presentation/widgets/strength_bar.dart';
 import '../../../widgets/custom_textfield.dart';
 import '../controller/popup_controller/popup_show.dart';
 
@@ -92,6 +93,14 @@ class _SignUpScreenState extends State<SignUpScreen> {
                   obscure: true,
                   validator: controller.validatePassword,
                 ),
+
+            SizedBox(height: 10,),
+                PasswordStrengthBar(),
+
+
+
+
+                ///======this is Button design=======
                 SizedBox(height: 24),
                 CustomButton(
                   text: AppStrings.label,
