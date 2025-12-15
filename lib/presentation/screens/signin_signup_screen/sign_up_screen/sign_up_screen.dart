@@ -98,8 +98,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 PasswordStrengthBar(),
 
 
-
-
                 ///======this is Button design=======
                 SizedBox(height: 24),
                 CustomButton(
